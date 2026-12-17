@@ -88,7 +88,7 @@ This is a development/operations workflow with a deliberately narrow reliability
 
 **Public repository:** [jeffreyturov-dev/changeproof-openclaw](https://github.com/jeffreyturov-dev/changeproof-openclaw)
 
-**Published skill:** [ChangeProof v1.0.1 on ClawHub](https://clawhub.ai/jeffreyturov-dev/changeproof) — install with `clawhub install changeproof`.
+**Published skill:** [ChangeProof v1.0.2 on ClawHub](https://clawhub.ai/jeffreyturov-dev/changeproof) — install with `clawhub install changeproof`.
 
 No login, private dataset, API key, or hosted service is needed for the deterministic demo. You need Python 3.10+.
 

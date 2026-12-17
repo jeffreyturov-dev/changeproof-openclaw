@@ -19,7 +19,7 @@ import sys
 import tempfile
 from typing import Any
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 DECISIONS = {"triaged", "deferred", "accepted"}
 
 

@@ -3,6 +3,7 @@ name: changeproof
 description: Triage dependency and API releases into evidence-backed consumer-impact reports. Use when asked to scan a bounded release feed, compare before/after OpenAPI contracts, deduplicate already triaged releases, or persist release decisions. Especially useful when a user needs proof of what an upgrade breaks instead of a semver guess.
 license: MIT
 allowed-tools: ["exec", "read"]
+permissions: ["file_read", "file_write"]
 metadata:
   openclaw:
     requires:

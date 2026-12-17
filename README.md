@@ -113,7 +113,7 @@ ChangeProof currently checks four used-contract conditions: removed operations, 
 
 ## ClawHub
 
-**Published:** [ChangeProof v1.0.1](https://clawhub.ai/jeffreyturov-dev/changeproof). The ClawHub moderation and ClawScan/AIG checks completed clean.
+**Published:** [ChangeProof v1.0.2](https://clawhub.ai/jeffreyturov-dev/changeproof). The ClawHub moderation and ClawScan/AIG checks completed clean.
 
 ```bash
 clawhub install changeproof

@@ -1,0 +1,101 @@
+Scan complete (w170t4ytdch0d6t1abk7m8xvj18m8k2e)
+{
+  "artifact": {
+    "displayName": "ChangeProof",
+    "fileCount": 5,
+    "slug": "changeproof",
+    "version": "1.0.1"
+  },
+  "completedAt": 1797499040694,
+  "createdAt": 1797498966703,
+  "jobId": "v5782n3hxc9bqmma2fwhak8b718m9hwr",
+  "ok": true,
+  "queue": {
+    "note": "Scans are asynchronous and may take time to complete.",
+    "position": null,
+    "queuedAhead": 0,
+    "queuedAheadIsEstimate": false,
+    "running": 0,
+    "runningIsEstimate": false
+  },
+  "report": {
+    "aig": {
+      "checkedAt": 1797499038944,
+      "findings": [],
+      "issueCount": 0,
+      "scannerVersion": "0.2.2",
+      "status": "clean",
+      "summary": "A.I.G reported 0 findings."
+    },
+    "clawscan": {
+      "checkedAt": 1797499038944,
+      "confidence": "medium",
+      "dimensions": [
+        {
+          "detail": "Status: ok. The verdict rates purpose and capability as aligned; the scanners reported no specific purpose or capability concern.",
+          "label": "Purpose & Capability",
+          "name": "purpose_capability",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: ok. The verdict rates instruction scope as acceptable, and AIG reported no findings related to skill instructions.",
+          "label": "Instruction Scope",
+          "name": "instruction_scope",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: ok. The verdict rates the install mechanism as acceptable; no install-mechanism issue was reported.",
+          "label": "Install Mechanism",
+          "name": "install_mechanism",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: note. The verdict flags this dimension for attention, but the supplied finding does not explain the reason, so the concern cannot be characterized further from these results.",
+          "label": "Credentials",
+          "name": "environment_proportionality",
+          "rating": "note"
+        },
+        {
+          "detail": "Status: note. Skillspector detected a file-writing capability in the Python script that is not covered by declared permissions; actual runtime permissions are unknown. References to paths absent from the artifact also left parts of the analysis partial, despite all five listed components being scanned.",
+          "label": "Persistence & Privilege",
+          "name": "persistence_privilege",
+          "rating": "note"
+        }
+      ],
+      "guidance": "The verdict is benign, but benign does not mean risk-free. Before installing, consider the undeclared file-writing capability and that several referenced paths were not available for review; the scan is complete for listed components but has these caveats.",
+      "status": "clean",
+      "summary": "The scanners returned a benign verdict with medium confidence: they reported no AIG findings and one least-privilege warning about file writing, while some referenced paths were not available for review.",
+      "verdict": "benign"
+    },
+    "skillspector": {
+      "checkedAt": 1797499038944,
+      "inspectionStatus": "completed",
+      "issueCount": 1,
+      "issues": [
+        {
+          "category": "MCP Least Privilege",
+          "confidence": 0.75,
+          "explanation": "The skill uses 'file_write' capability that is not covered by the declared 'allowed-tools' preapproval. Review the host runtime's actual enforcement policy; runtime permissions are unknown unless separately verified, and this declaration alone does not establish a permission ceiling.",
+          "file": "scripts/changeproof.py",
+          "finding": "Code capability 'file_write' detected in scripts/changeproof.py but not covered by declared permissions.",
+          "issueId": "LP1",
+          "pattern": "Code capability 'file_write' detected in scripts/changeproof.py but not covered by declared permissions.",
+          "remediation": "Review whether the 'file_write' capability is required and whether the host runtime policy permits it; runtime permissions are unknown unless separately verified. Remove code that does not need the capability; do not broaden 'allowed-tools' preapproval solely to silence this finding.",
+          "severity": "HIGH",
+          "startLine": 1
+        }
+      ],
+      "recommendation": "CAUTION",
+      "scannerVersion": "2.13.7",
+      "score": 24,
+      "severity": "MEDIUM",
+      "status": "suspicious"
+    }
+  },
+  "scanId": "w170t4ytdch0d6t1abk7m8xvj18m8k2e",
+  "sourceKind": "published",
+  "status": "succeeded",
+  "update": true,
+  "updatedAt": 1797499040776,
+  "writtenBack": true
+}
