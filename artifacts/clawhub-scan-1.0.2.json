@@ -1,0 +1,88 @@
+Scan complete (w17ek6key1xgfw3441k9tz64kn8m8yjy)
+{
+  "artifact": {
+    "displayName": "ChangeProof",
+    "fileCount": 5,
+    "slug": "changeproof",
+    "version": "1.0.2"
+  },
+  "completedAt": 1797499194622,
+  "createdAt": 1797499113277,
+  "jobId": "v57d8swjzezby8wc4hmv2txdq58m9fyw",
+  "ok": true,
+  "queue": {
+    "note": "Scans are asynchronous and may take time to complete.",
+    "position": null,
+    "queuedAhead": 0,
+    "queuedAheadIsEstimate": false,
+    "running": 0,
+    "runningIsEstimate": false
+  },
+  "report": {
+    "aig": {
+      "checkedAt": 1797499192407,
+      "findings": [],
+      "issueCount": 0,
+      "scannerVersion": "0.2.2",
+      "status": "clean",
+      "summary": "A.I.G reported 0 findings."
+    },
+    "clawscan": {
+      "checkedAt": 1797499192407,
+      "confidence": "medium",
+      "dimensions": [
+        {
+          "detail": "Status: ok. The scanners reported no issues and rated the skill’s risk low, with a safe recommendation.",
+          "label": "Purpose & Capability",
+          "name": "purpose_capability",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: ok. No instruction-related findings were reported.",
+          "label": "Instruction Scope",
+          "name": "instruction_scope",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: ok. No install-related findings were reported.",
+          "label": "Install Mechanism",
+          "name": "install_mechanism",
+          "rating": "ok"
+        },
+        {
+          "detail": "Status: note. The skill includes an executable Python script, and the scanner found several example paths referenced by SKILL.md that were not bundled; these references were only partially resolved, so evidence about them is incomplete.",
+          "label": "Credentials",
+          "name": "environment_proportionality",
+          "rating": "note"
+        },
+        {
+          "detail": "Status: ok. No persistence or privilege-related findings were reported.",
+          "label": "Persistence & Privilege",
+          "name": "persistence_privilege",
+          "rating": "ok"
+        }
+      ],
+      "guidance": "The scanners found no security issues in the inspected files, but their evidence is incomplete for several paths referenced in the instructions. Consider whether you trust the skill and its author before installing; benign does not mean risk-free.",
+      "status": "clean",
+      "summary": "The scanners report no security findings and rate the skill benign, with medium overall confidence and a note about environment proportionality.",
+      "verdict": "benign"
+    },
+    "skillspector": {
+      "checkedAt": 1797499192407,
+      "inspectionStatus": "completed",
+      "issueCount": 0,
+      "issues": [],
+      "recommendation": "SAFE",
+      "scannerVersion": "2.13.7",
+      "score": 0,
+      "severity": "LOW",
+      "status": "clean"
+    }
+  },
+  "scanId": "w17ek6key1xgfw3441k9tz64kn8m8yjy",
+  "sourceKind": "published",
+  "status": "succeeded",
+  "update": true,
+  "updatedAt": 1797499194735,
+  "writtenBack": true
+}
