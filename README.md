@@ -93,7 +93,7 @@ The committed [`artifacts/openclaw-run.json`](artifacts/openclaw-run.json) is th
 - [Generated report](artifacts/demo/report.md)
 - [Evidence artifact](artifacts/demo/evidence/acme-invoices-3.0.0-ba220b276a4f.json)
 - [Persistent state](artifacts/demo/state.json) and [second scan](artifacts/demo/scan-after.json)
-- **Offline verification:** 6/6 tests passing; `npm audit`: 0 vulnerabilities
+- **Offline verification:** 6/6 tests passing; Pyright: 0 errors; `npm audit`: 0 vulnerabilities
 
 ## Tests
 

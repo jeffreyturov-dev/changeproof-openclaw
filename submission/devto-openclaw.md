@@ -88,7 +88,7 @@ This is a development/operations workflow with a deliberately narrow reliability
 
 **Public repository:** [jeffreyturov-dev/changeproof-openclaw](https://github.com/jeffreyturov-dev/changeproof-openclaw)
 
-**Published skill:** [ChangeProof v1.0.2 on ClawHub](https://clawhub.ai/jeffreyturov-dev/changeproof) — install with `clawhub install changeproof`.
+**Published skill:** [ChangeProof on ClawHub](https://clawhub.ai/jeffreyturov-dev/changeproof) — install with `clawhub install changeproof`.
 
 No login, private dataset, API key, or hosted service is needed for the deterministic demo. You need Python 3.10+.
 
@@ -114,6 +114,7 @@ To reproduce the agent orchestration, install OpenClaw 2026.12.14, point its wor
 ### Verification already run
 
 - **6/6 offline integration tests passing**, including persistence, deduplication, path traversal rejection, type changes, and fail-closed reporting.
+- **0 Pyright errors** for the checker and its tests.
 - **7 assistant turns and 7 OpenClaw tool calls**, with zero tool failures in the recorded run.
 - **0 npm audit vulnerabilities** in the repository package (the checker itself uses only Python's standard library).
 - Exact source and evidence digests are committed with the artifacts.
