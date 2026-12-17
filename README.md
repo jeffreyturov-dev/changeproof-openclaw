@@ -113,11 +113,13 @@ ChangeProof currently checks four used-contract conditions: removed operations, 
 
 ## ClawHub
 
-The publishable skill is [`skills/changeproof`](skills/changeproof). Install after publication:
+**Published:** [ChangeProof v1.0.1](https://clawhub.ai/jeffreyturov-dev/changeproof). The ClawHub moderation and ClawScan/AIG checks completed clean.
 
 ```bash
 clawhub install changeproof
 ```
+
+The publishable source is [`skills/changeproof`](skills/changeproof).
 
 ## License
 

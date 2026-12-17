@@ -1,6 +1,6 @@
 {
   "name": "changeproof-openclaw",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "Evidence-backed dependency release triage with OpenClaw and deterministic OpenAPI consumer-contract checks",
   "license": "MIT",

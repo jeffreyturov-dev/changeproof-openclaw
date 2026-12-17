@@ -6,6 +6,6 @@ test_spec_escape_returns_actionable_error (test_changeproof.ChangeProofTests.tes
 test_type_change_is_detected_without_other_findings (test_changeproof.ChangeProofTests.test_type_change_is_detected_without_other_findings) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 2.716s
+Ran 6 tests in 2.870s
 
 OK

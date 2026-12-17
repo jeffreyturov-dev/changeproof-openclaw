@@ -19,7 +19,7 @@ import sys
 import tempfile
 from typing import Any
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 DECISIONS = {"triaged", "deferred", "accepted"}
 
 
@@ -107,7 +107,8 @@ def load_state(path: str | Path) -> dict[str, Any]:
 def command_scan(args: argparse.Namespace) -> dict[str, Any]:
     payload = load_json(args.releases)
     raw_releases = payload.get("releases") if isinstance(payload, dict) else None
-    require(isinstance(raw_releases, list) and raw_releases, "Input must contain a non-empty releases array")
+    if not isinstance(raw_releases, list) or not raw_releases:
+        raise ChangeProofError("Input must contain a non-empty releases array")
     releases = [validate_release(item, i) for i, item in enumerate(raw_releases)]
     ids = [item["id"] for item in releases]
     require(len(ids) == len(set(ids)), "Release IDs must be unique within the input")
@@ -273,7 +274,8 @@ def compare_release(release: dict[str, Any], before_path: Path, before: dict[str
 def command_check(args: argparse.Namespace) -> dict[str, Any]:
     scan = load_json(args.scan)
     releases = scan.get("new_releases") if isinstance(scan, dict) else None
-    require(isinstance(releases, list), "Scan has no new_releases array")
+    if not isinstance(releases, list):
+        raise ChangeProofError("Scan has no new_releases array")
     selected = [item for item in releases if item.get("id") == args.release_id]
     require(len(selected) == 1, f"Release ID is not present as a new release in this scan: {args.release_id}")
     release = validate_release(selected[0], 0)
@@ -334,7 +336,8 @@ def render_report(scan: dict[str, Any], evidence_items: list[dict[str, Any]]) ->
 def command_render(args: argparse.Namespace) -> dict[str, Any]:
     scan = load_json(args.scan)
     releases = scan.get("new_releases") if isinstance(scan, dict) else None
-    require(isinstance(releases, list), "Scan has no new_releases array")
+    if not isinstance(releases, list):
+        raise ChangeProofError("Scan has no new_releases array")
     evidence_items = []
     for release in releases:
         path = Path(args.evidence_dir) / f"{artifact_key(release['id'])}.json"

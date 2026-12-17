@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": "pending-publication",
+  "slug": "changeproof",
+  "displayName": "ChangeProof",
+  "folder": "/opt/data/projet/changeproof-openclaw/skills/changeproof",
+  "version": "1.0.0",
+  "latestVersion": null,
+  "fileCount": 4,
+  "fingerprint": "12968c5b0a530c90e647df3e0194fbef2d9ab6e5099d078172793ca3ae47b755",
+  "versionId": "k97ccdgaa3mt40fx49p6fa46hh8m82th",
+  "publicationStatus": "pending",
+  "attemptId": "zx7dd1eby1a2hqrp561s13k2j18m89ep"
+}
