@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "processed": {
+    "@acme/invoices@2.8.1": {
+      "release_id": "@acme/invoices@2.8.1",
+      "decision": "accepted",
+      "note": "MOCK prior triage; retained to demonstrate scan deduplication.",
+      "evidence": "demo/initial-prior-evidence.json",
+      "evidence_sha256": "initial-demo-record",
+      "recorded_at": "2026-11-02T10:00:00Z"
+    }
+  },
+  "history": [
+    {
+      "release_id": "@acme/invoices@2.8.1",
+      "decision": "accepted",
+      "note": "MOCK prior triage; retained to demonstrate scan deduplication.",
+      "evidence": "demo/initial-prior-evidence.json",
+      "evidence_sha256": "initial-demo-record",
+      "recorded_at": "2026-11-02T10:00:00Z"
+    }
+  ]
+}

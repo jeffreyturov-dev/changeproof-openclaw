@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "status": "ok",
+  "final": "The unattended end-to-end mock demo completed successfully. Here are the four requested deliverables:\n\n---\n\n## Results\n\n### (1) Verdict and exact rule IDs — `@acme/invoices@3.0.0`\n\n**Verdict: `action_required`** — 3 findings against declared consumer usage:\n\n| # | Rule ID | Severity | Finding |\n|---|---|---|---|\n| 1 | **CP001_USED_OPERATION_REMOVED** | 🔴 critical | `GET /v1/invoices/{id}/pdf` was removed — the endpoint the caller depends on no longer exists |\n| 2 | **CP002_USED_RESPONSE_PROPERTY_REMOVED** | 🟠 high | Response property `amount` at the declared JSON pointer was removed (renamed to `amount_minor` in v3) |\n| 3 | **CP003_USED_REQUEST_NOW_REQUIRED** | 🟠 high | `idempotency_key` is newly required by `POST /v1/invoices`; callers omitting it will be rejected |\n\n---\n\n### (2) Report path\n\n```\ndemo/work/report.md\n```\n\n---\n\n### (3) Processed count and duplicate count after the second scan\n\n| Metric | Value |\n|---|---|\n| New releases found | **0** |\n| Duplicates (already triaged) | **2** (`@acme/invoices@3.0.0` and `@acme/invoices@2.8.1`) |\n| Total processed in state | **2** |\n\nDeduplication is proven: recording `@acme/invoices@3.0.0` as `triaged` caused the second scan to report it as a duplicate alongside the pre-existing `@acme/invoices@2.8.1`.\n\n---\n\n### (4) Compatibility limitation — one sentence\n\n> `no_used_contract_impact` means only that the deterministic checks found no impact on the **declared consumer usage**; it is not a proof of runtime compatibility, because undeclared operations, implicit response shapes, and runtime behaviours are outside the tool's scope.",
+  "payloads": [
+    {
+      "text": "The unattended end-to-end mock demo completed successfully. Here are the four requested deliverables:\n\n---\n\n## Results\n\n### (1) Verdict and exact rule IDs — `@acme/invoices@3.0.0`\n\n**Verdict: `action_required`** — 3 findings against declared consumer usage:\n\n| # | Rule ID | Severity | Finding |\n|---|---|---|---|\n| 1 | **CP001_USED_OPERATION_REMOVED** | 🔴 critical | `GET /v1/invoices/{id}/pdf` was removed — the endpoint the caller depends on no longer exists |\n| 2 | **CP002_USED_RESPONSE_PROPERTY_REMOVED** | 🟠 high | Response property `amount` at the declared JSON pointer was removed (renamed to `amount_minor` in v3) |\n| 3 | **CP003_USED_REQUEST_NOW_REQUIRED** | 🟠 high | `idempotency_key` is newly required by `POST /v1/invoices`; callers omitting it will be rejected |\n\n---\n\n### (2) Report path\n\n```\ndemo/work/report.md\n```\n\n---\n\n### (3) Processed count and duplicate count after the second scan\n\n| Metric | Value |\n|---|---|\n| New releases found | **0** |\n| Duplicates (already triaged) | **2** (`@acme/invoices@3.0.0` and `@acme/invoices@2.8.1`) |\n| Total processed in state | **2** |\n\nDeduplication is proven: recording `@acme/invoices@3.0.0` as `triaged` caused the second scan to report it as a duplicate alongside the pre-existing `@acme/invoices@2.8.1`.\n\n---\n\n### (4) Compatibility limitation — one sentence\n\n> `no_used_contract_impact` means only that the deterministic checks found no impact on the **declared consumer usage**; it is not a proof of runtime compatibility, because undeclared operations, implicit response shapes, and runtime behaviours are outside the tool's scope.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 8,
+    "output": 2050,
+    "cacheRead": 67872,
+    "cacheWrite": 14704,
+    "cacheWrite1h": 0,
+    "cacheWrite5m": 14704,
+    "total": 84634
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 1
+  },
+  "toolSummary": {
+    "calls": 7,
+    "tools": [
+      "skills_read",
+      "dispatch_action",
+      "exec"
+    ],
+    "failures": 0
+  },
+  "model": "claude-sonnet-4-6",
+  "provider": "anthropic",
+  "sessionId": "c2deb620-3def-4048-8e3f-14f67e910c33"
+}

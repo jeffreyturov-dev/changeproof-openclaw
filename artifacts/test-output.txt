@@ -1,0 +1,11 @@
+test_demo_detects_exact_consumer_impacts_and_renders (test_changeproof.ChangeProofTests.test_demo_detects_exact_consumer_impacts_and_renders) ... ok
+test_empty_scan_renders_empty_report_without_inventing_evidence (test_changeproof.ChangeProofTests.test_empty_scan_renders_empty_report_without_inventing_evidence) ... ok
+test_record_is_persistent_and_second_scan_deduplicates (test_changeproof.ChangeProofTests.test_record_is_persistent_and_second_scan_deduplicates) ... ok
+test_render_fails_closed_when_evidence_is_missing (test_changeproof.ChangeProofTests.test_render_fails_closed_when_evidence_is_missing) ... ok
+test_spec_escape_returns_actionable_error (test_changeproof.ChangeProofTests.test_spec_escape_returns_actionable_error) ... ok
+test_type_change_is_detected_without_other_findings (test_changeproof.ChangeProofTests.test_type_change_is_detected_without_other_findings) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.716s
+
+OK

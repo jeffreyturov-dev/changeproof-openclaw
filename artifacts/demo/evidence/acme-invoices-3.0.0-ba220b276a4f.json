@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "release_id": "@acme/invoices@3.0.0",
+  "package": "@acme/invoices",
+  "version": "3.0.0",
+  "source_url": "https://example.com/acme/invoices/releases/3.0.0",
+  "checked_at": "2026-12-17T08:28:06.418053Z",
+  "status": "action_required",
+  "findings": [
+    {
+      "rule": "CP001_USED_OPERATION_REMOVED",
+      "severity": "critical",
+      "summary": "Used operation GET /v1/invoices/{id}/pdf was removed.",
+      "evidence": {
+        "before": "/opt/data/projet/changeproof-openclaw/demo/before.openapi.json",
+        "after": "/opt/data/projet/changeproof-openclaw/demo/after.openapi.json",
+        "operation": "GET /v1/invoices/{id}/pdf"
+      },
+      "recommendation": "Keep the old operation available or migrate the caller before upgrading."
+    },
+    {
+      "rule": "CP003_USED_REQUEST_NOW_REQUIRED",
+      "severity": "high",
+      "summary": "Request property 'idempotency_key' is newly required by POST /v1/invoices.",
+      "evidence": {
+        "operation": "POST /v1/invoices",
+        "property": "idempotency_key",
+        "before_required": [
+          "customer_id"
+        ],
+        "after_required": [
+          "customer_id",
+          "idempotency_key"
+        ]
+      },
+      "recommendation": "Send a valid value or pin the previous version until the caller is updated."
+    },
+    {
+      "rule": "CP002_USED_RESPONSE_PROPERTY_REMOVED",
+      "severity": "high",
+      "summary": "Used response property at /properties/amount no longer exists.",
+      "evidence": {
+        "operation": "POST /v1/invoices",
+        "json_pointer": "/paths/~1v1~1invoices/post/responses/200/content/application/json/schema/properties/amount",
+        "before": {
+          "type": "number"
+        },
+        "after": null
+      },
+      "recommendation": "Map the replacement explicitly and add a consumer contract test before upgrading."
+    }
+  ],
+  "scope": "Only declared consumer usage is assessed; this is not a proof of runtime compatibility.",
+  "specs": {
+    "before": "/opt/data/projet/changeproof-openclaw/demo/before.openapi.json",
+    "after": "/opt/data/projet/changeproof-openclaw/demo/after.openapi.json"
+  },
+  "digests": {
+    "before_sha256": "99a6b73d6f27ab024da4f68538dd1ac2822d50a4cbf9adb6ef02693d496fcf9a",
+    "after_sha256": "0844194fe2e983112ea81c1dab7a00abf92165d32cb93fd5e712274900db8e55"
+  }
+}

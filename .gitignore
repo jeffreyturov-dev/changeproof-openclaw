@@ -1,0 +1,12 @@
+node_modules/
+.openclaw/
+.runtime/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+demo/work/
+demo/openclaw.local.json
+dist/
+*.log
+artifacts/video/page@*.webm

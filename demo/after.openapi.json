@@ -1,0 +1,16 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "MOCK Acme Invoices API", "version": "3.0.0" },
+  "paths": {
+    "/v1/invoices": {
+      "post": {
+        "operationId": "createInvoiceV3",
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "type": "object", "required": ["customer_id", "idempotency_key"], "properties": { "customer_id": { "type": "string" }, "idempotency_key": { "type": "string" } } } } }
+        },
+        "responses": { "200": { "description": "Invoice", "content": { "application/json": { "schema": { "type": "object", "required": ["id", "amount_minor"], "properties": { "id": { "type": "string" }, "amount_minor": { "type": "integer" }, "currency": { "type": "string" } } } } } } }
+      }
+    }
+  }
+}

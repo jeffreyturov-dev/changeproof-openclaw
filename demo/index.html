@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChangeProof — actual OpenClaw run</title>
+<style>
+:root{--bg:#0b0d12;--panel:#121620;--line:#293142;--text:#eef2ff;--muted:#9aa7bd;--orange:#ff7a45;--green:#45d39a;--red:#ff6b75;--amber:#ffc857}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#242033 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:auto;padding:38px 44px}header{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}.eyebrow{color:var(--orange);font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{font-size:46px;line-height:1.05;margin:10px 0 12px;letter-spacing:-.04em}h2{font-size:22px;margin:0 0 14px}.sub{color:var(--muted);font-size:18px;max-width:700px}.badge{border:1px solid #3a4459;background:#171c27;border-radius:99px;padding:8px 13px;color:#cdd6e8;font-size:13px;white-space:nowrap}.badge.real{border-color:#247e61;color:var(--green)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}.step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.step b{display:block;color:var(--orange);font-size:12px;letter-spacing:.08em}.step span{font-weight:700}.tabs{display:flex;gap:8px;margin:20px 0 12px}.tabs button{cursor:pointer;border:1px solid var(--line);background:#121620;color:var(--muted);border-radius:9px;padding:10px 16px;font-weight:700}.tabs button.active{background:var(--orange);border-color:var(--orange);color:#16100d}.panel{min-height:350px;background:rgba(18,22,32,.96);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 22px 70px #0005}.view{display:none}.view.active{display:block}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{background:#0c1018;border:1px solid var(--line);border-radius:12px;padding:16px}.metric strong{display:block;font-size:28px}.metric span{color:var(--muted);font-size:13px}.command{margin-top:18px;background:#090c11;border:1px solid #273043;border-radius:12px;padding:18px;color:#c9d5e8;font:14px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap}.command .prompt{color:var(--orange)}.finding{border:1px solid var(--line);border-left:4px solid var(--amber);background:#0c1018;border-radius:10px;padding:14px 16px;margin:10px 0}.finding.critical{border-left-color:var(--red)}.finding code{color:var(--amber);font-weight:800}.finding p{margin:7px 0 0;color:#d2dbea}.verdict{color:var(--red);font-weight:800}.note{color:var(--muted);font-size:14px;margin-top:16px}.state-ok{color:var(--green);font-size:20px;font-weight:800}pre{white-space:pre-wrap;word-break:break-word;background:#090c11;border:1px solid var(--line);border-radius:10px;padding:16px;max-height:300px;overflow:auto;color:#cbd5e5;font:13px/1.5 ui-monospace,monospace}footer{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:18px}.link{color:#b7c5dc}#error{color:var(--red)}
+</style>
+</head>
+<body><main>
+<header><div><div class="eyebrow">OpenClaw Challenge · Workshop Wonders</div><h1>ChangeProof</h1><div class="sub">Release triage with proof of consumer impact — not a semver guess.</div></div><div class="badge real">● ACTUAL OPENCLAW RUN</div></header>
+<div class="flow"><div class="step"><b>01 · SCAN</b><span>Deduplicate releases</span></div><div class="step"><b>02 · CHECK</b><span>Compare contracts</span></div><div class="step"><b>03 · REPORT</b><span>Cite exact findings</span></div><div class="step"><b>04 · RECORD</b><span>Persist + verify</span></div></div>
+<nav class="tabs"><button data-view="run" class="active">OpenClaw run</button><button data-view="evidence">Evidence</button><button data-view="state">Persistent state</button><button data-view="report">Full report</button></nav>
+<section class="panel">
+<div id="run" class="view active"><h2>One agent, seven coordinated tool calls</h2><div class="metrics"><div class="metric"><strong id="turns">—</strong><span>assistant turns</span></div><div class="metric"><strong id="tools">—</strong><span>tool calls · 0 failures</span></div><div class="metric"><strong id="model">—</strong><span>model</span></div><div class="metric"><strong id="status">—</strong><span>run status</span></div></div><div class="command"><span class="prompt">$</span> openclaw agent exec --message-file demo/prompt.md --json
+
+→ skills_read: changeproof/SKILL.md
+→ exec: scan → check → render
+→ exec: record → status → scan-after
+
+<span class="state-ok">✓ action_required · 3 evidence-backed findings</span></div><p class="note">Run receipt: <span id="session" class="link"></span></p></div>
+<div id="evidence" class="view"><h2><span class="verdict">action_required</span> · @acme/invoices@3.0.0</h2><div id="findings"></div><p class="note">Each finding includes a rule ID, machine-readable evidence, and a migration recommendation. Both OpenAPI inputs are SHA-256 pinned.</p></div>
+<div id="state" class="view"><h2>Triage survives the run — and deduplicates</h2><div class="metrics"><div class="metric"><strong id="processed">—</strong><span>processed releases</span></div><div class="metric"><strong id="duplicates">—</strong><span>duplicates on second scan</span></div><div class="metric"><strong id="fresh">—</strong><span>new releases remaining</span></div><div class="metric"><strong>SHA-256</strong><span>evidence digest recorded</span></div></div><pre id="state-json"></pre></div>
+<div id="report" class="view"><h2>Generated evidence report</h2><pre id="report-text"></pre></div>
+<div id="error"></div>
+</section>
+<footer><span>MOCK Acme data · no network fetch · no dependency upgrade</span><span>Actual artifacts generated 17 Dec 2026 · OpenClaw 2026.12.14</span></footer>
+</main><script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,.view').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(b.dataset.view).classList.add('active')});
+async function json(path){const r=await fetch(path);if(!r.ok)throw new Error(path+' '+r.status);return r.json()}
+(async()=>{try{
+ const run=await json('/artifacts/openclaw-run.json');$('turns').textContent=run.assistantTurns;$('tools').textContent=run.toolSummary.calls;$('model').textContent='Sonnet 4.6';$('status').textContent=run.status.toUpperCase();$('session').textContent=run.sessionId;
+ const evidence=await json('/artifacts/demo/evidence/acme-invoices-3.0.0-ba220b276a4f.json');$('findings').innerHTML=evidence.findings.map(f=>`<div class="finding ${f.severity}"><code>${f.rule}</code> · ${f.severity}<p>${f.summary}</p></div>`).join('');
+ const state=await json('/artifacts/demo/state.json');const after=await json('/artifacts/demo/scan-after.json');$('processed').textContent=Object.keys(state.processed).length;$('duplicates').textContent=after.duplicates.length;$('fresh').textContent=after.new_releases.length;$('state-json').textContent=JSON.stringify(state.processed['@acme/invoices@3.0.0'],null,2);
+ $('report-text').textContent=await(await fetch('/artifacts/demo/report.md')).text();
+}catch(e){$('error').textContent=e.message}})();
+</script></body></html>

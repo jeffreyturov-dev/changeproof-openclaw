@@ -1,0 +1,22 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "MOCK Acme Invoices API", "version": "2.8.0" },
+  "paths": {
+    "/v1/invoices/{id}/pdf": {
+      "get": {
+        "operationId": "getInvoicePdf",
+        "responses": { "200": { "description": "PDF", "content": { "application/json": { "schema": { "type": "object", "properties": { "url": { "type": "string" } } } } } } }
+      }
+    },
+    "/v1/invoices": {
+      "post": {
+        "operationId": "createInvoice",
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "type": "object", "required": ["customer_id"], "properties": { "customer_id": { "type": "string" }, "idempotency_key": { "type": "string" } } } } }
+        },
+        "responses": { "200": { "description": "Invoice", "content": { "application/json": { "schema": { "type": "object", "required": ["id", "amount"], "properties": { "id": { "type": "string" }, "amount": { "type": "number" }, "currency": { "type": "string" } } } } } } }
+      }
+    }
+  }
+}

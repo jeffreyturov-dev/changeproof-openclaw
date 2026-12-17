@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "processed": {
+    "@acme/invoices@2.8.1": {
+      "release_id": "@acme/invoices@2.8.1",
+      "decision": "accepted",
+      "note": "MOCK prior triage; retained to demonstrate scan deduplication.",
+      "evidence": "demo/initial-prior-evidence.json",
+      "evidence_sha256": "initial-demo-record",
+      "recorded_at": "2026-11-02T10:00:00Z"
+    },
+    "@acme/invoices@3.0.0": {
+      "release_id": "@acme/invoices@3.0.0",
+      "decision": "triaged",
+      "note": "Evidence confirms 3 breaking changes (CP001 critical, CP002 high, CP003 high): GET /v1/invoices/{id}/pdf removed, response property amount removed, idempotency_key newly required. Caller migration required before upgrade.",
+      "evidence": "/opt/data/projet/changeproof-openclaw/demo/work/evidence/acme-invoices-3.0.0-ba220b276a4f.json",
+      "evidence_sha256": "77314a8b62c030a869d6081ea60f3efee44e49c9e4eb2dda2bb07c8c5f76edc6",
+      "recorded_at": "2026-12-17T08:28:17.264467Z"
+    }
+  },
+  "history": [
+    {
+      "release_id": "@acme/invoices@2.8.1",
+      "decision": "accepted",
+      "note": "MOCK prior triage; retained to demonstrate scan deduplication.",
+      "evidence": "demo/initial-prior-evidence.json",
+      "evidence_sha256": "initial-demo-record",
+      "recorded_at": "2026-11-02T10:00:00Z"
+    },
+    {
+      "release_id": "@acme/invoices@3.0.0",
+      "decision": "triaged",
+      "note": "Evidence confirms 3 breaking changes (CP001 critical, CP002 high, CP003 high): GET /v1/invoices/{id}/pdf removed, response property amount removed, idempotency_key newly required. Caller migration required before upgrade.",
+      "evidence": "/opt/data/projet/changeproof-openclaw/demo/work/evidence/acme-invoices-3.0.0-ba220b276a4f.json",
+      "evidence_sha256": "77314a8b62c030a869d6081ea60f3efee44e49c9e4eb2dda2bb07c8c5f76edc6",
+      "recorded_at": "2026-12-17T08:28:17.264467Z"
+    }
+  ]
+}

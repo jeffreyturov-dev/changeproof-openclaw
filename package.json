@@ -1,0 +1,16 @@
+{
+  "name": "changeproof-openclaw",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Evidence-backed dependency release triage with OpenClaw and deterministic OpenAPI consumer-contract checks",
+  "license": "MIT",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "demo:prepare": "mkdir -p demo/work && cp demo/state.initial.json demo/work/state.json",
+    "demo:agent": "npx --yes openclaw@2026.12.14 agent exec --model anthropic/claude-sonnet-4-6 --thinking low --message-file demo/prompt.md --json"
+  },
+  "keywords": ["openclaw", "clawhub", "openapi", "release-triage", "agent"],
+  "author": "Veysel Artur Rodrigues Adaga",
+  "repository": { "type": "git", "url": "https://github.com/jeffreyturov-dev/changeproof-openclaw.git" }
+}

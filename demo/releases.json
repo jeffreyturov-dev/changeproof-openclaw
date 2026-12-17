@@ -1,0 +1,36 @@
+{
+  "releases": [
+    {
+      "id": "@acme/invoices@3.0.0",
+      "package": "@acme/invoices",
+      "version": "3.0.0",
+      "published_at": "2026-12-16T09:00:00Z",
+      "source_url": "https://example.com/acme/invoices/releases/3.0.0",
+      "summary": "MOCK release: API v3 removes the legacy PDF endpoint, renames amount to amount_minor, and requires an idempotency key.",
+      "before": "before.openapi.json",
+      "after": "after.openapi.json",
+      "usage": {
+        "operations": ["GET /v1/invoices/{id}/pdf", "POST /v1/invoices"],
+        "response_properties": [
+          "/paths/~1v1~1invoices/post/responses/200/content/application/json/schema/properties/amount"
+        ],
+        "request_properties": ["customer_id", "idempotency_key"]
+      }
+    },
+    {
+      "id": "@acme/invoices@2.8.1",
+      "package": "@acme/invoices",
+      "version": "2.8.1",
+      "published_at": "2026-11-02T09:00:00Z",
+      "source_url": "https://example.com/acme/invoices/releases/2.8.1",
+      "summary": "MOCK historical release used to prove deduplication.",
+      "before": "before.openapi.json",
+      "after": "before.openapi.json",
+      "usage": {
+        "operations": ["POST /v1/invoices"],
+        "response_properties": [],
+        "request_properties": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "tool": "changeproof",
+  "tool_version": "1.0.0",
+  "scanned_at": "2026-12-17T08:28:17.549883Z",
+  "input": "/opt/data/projet/changeproof-openclaw/demo/releases.json",
+  "new_releases": [],
+  "duplicates": [
+    "@acme/invoices@3.0.0",
+    "@acme/invoices@2.8.1"
+  ],
+  "next": "Run check once for every new release, then render; do not infer compatibility from semver."
+}
