@@ -1,0 +1,11 @@
+{
+  "url": "https://dev.to/jeffreyturov/changeproof-i-taught-openclaw-to-prove-which-dependency-releases-break-you-5aco",
+  "title": "ChangeProof: I taught OpenClaw to prove which dependency releases break you - DEV Community",
+  "unpublished": false,
+  "transcoding": false,
+  "challenge_banner": false,
+  "clawhub_link": 1,
+  "video_links": 2,
+  "cover_images": 1,
+  "text_start": "Skip to content\nPowered by Algolia \nCreate Post\n7\n0\nAdd reaction\n0\nJump to Comments\n0\nSave\nBoost\nEditManageStats\nJeffrey Turov\n\nPosted on Dec 17\n\nChangeProof: I taught OpenClaw to prove which dependency releases break you\n#\nopenclawchallenge\n#\ndevchallenge\n#\nopensource\n#\nproductivity\n\nThis is a submission for the OpenClaw Challenge: Round 2.\n\nWhat it does\n\nChangeProof answers a question I have repeatedly seen release summaries miss: does this change affect the API surface my application actually consumes?\n\nA major version number is not evidence. Neither is a confident changelog summary. ChangeProof gives OpenClaw a deterministic workflow that turns a release feed and before/after OpenAPI documents into:\n\na deduplicated queue of unprocessed releases;\nexact, rule-identified consumer impacts;\na human-readable report with SHA-256-pinned evidence;\npersistent triage decisions that survive the agent run.\n\nIt is built for maintainers and engineering teams who need release triage they can inspect and reproduce. The agent coordinates the workflow; the deterministic checker makes the compatibility claims. OpenClaw does not get to declare a release safe just because the changelog sounds harmle"
+}

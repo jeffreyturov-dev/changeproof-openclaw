@@ -2,6 +2,7 @@
 title: "ChangeProof: I taught OpenClaw to prove which dependency releases break you"
 published: true
 description: "An evidence-backed OpenClaw skill that scans releases, checks the contracts you actually consume, and preserves triage state."
+main_image: "https://raw.githubusercontent.com/jeffreyturov-dev/changeproof-openclaw/main/artifacts/video/changeproof-cover.png"
 tags: openclawchallenge, devchallenge, opensource, productivity
 ---
 
@@ -51,7 +52,11 @@ The separation matters: **OpenClaw supplies orchestration and context; determini
 
 ## Demo
 
-The 26-second video attached to this post is recorded from the **actual generated artifacts**, not a mocked UI. The release data itself is deliberately labelled MOCK.
+The 26-second demo video is recorded from the **actual generated artifacts**, not a mocked UI. The release data itself is deliberately labelled MOCK.
+
+**[Watch the 26-second MP4 demo](https://github.com/jeffreyturov-dev/changeproof-openclaw/blob/main/artifacts/video/changeproof-demo.mp4).**
+
+[![ChangeProof demo: actual OpenClaw run, seven tool calls, three findings](https://raw.githubusercontent.com/jeffreyturov-dev/changeproof-openclaw/main/artifacts/video/changeproof-cover.png)](https://github.com/jeffreyturov-dev/changeproof-openclaw/blob/main/artifacts/video/changeproof-demo.mp4)
 
 For `@acme/invoices@3.0.0`, the real OpenClaw run found:
 
